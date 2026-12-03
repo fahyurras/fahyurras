@@ -1,0 +1,36 @@
+/* 1. Inisialisasi */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* 2. Dasar */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { width: 100%; height: 100%; background: #e4e4e4; overflow: hidden; }
+
+/* 3. Konten Kontainer */
+/* Dasar-Dasar (Di HTML) */
+
+/* Isi */
+/* Tentang */
+.picture-container {
+  width: 80px; height: 80px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 0 7.25px 0.25px black;
+  overflow: hidden;
+  transition: 0.5s ease;
+  animation: showItem 0.75s ease;
+}
+
+.picture-container:hover { box-shadow: 0 0 0 0 black; }
+
+.link-icon { font-size: 1.5rem; color: white; transition: 0.3s ease; }
+
+#link-youtube:hover { color: #fd2d2d; }
+#link-tiktok:hover { color: cyan; }
+#link-instagram:hover { color: #e1036c; }
+#link-facebook:hover { color: #007aff; }
+#link-x:hover, #link-threads:hover, #link-github:hover { color: black; }
+
+/* 4. Animasi */
+@keyframes showItem { from { opacity: 0; transform: translate(0, 100%); } to { opacity: 1; transform: translate(0, 0); } }
+@keyframes blink { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+@keyframes inifite-scroll { from { transform: translate(0, 0); } to { transform: translate(-100%, 0); } }
