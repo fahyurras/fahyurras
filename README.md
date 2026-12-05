@@ -16,4 +16,3 @@ Hi, im FahYurRas. I am an informatics engineering student from Lampung, Indonesi
 [![Facebook](https://img.shields.io/badge/Facebook-007AFF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/fahyurras12)
 [![X/Twitter](https://img.shields.io/badge/X-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FahYurRas18)
 [![Threads](https://img.shields.io/badge/Threads-black?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@fahyurras)
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)](https://www.github.com/fahyurras)

@@ -9,4 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
     } else { document.getElementById('cursor').style = "display: none;"; }
   }
   typingText();
+  
+  if (document.getElementById('year')) document.getElementById('year').textContent = new Date().getFullYear();
 });
