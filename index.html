@@ -33,24 +33,14 @@
     /* About */
     .link-icon { font-size: 1.3rem; color: white; text-decoration: none; transition: 0.3s ease; }
     
-    #link-youtube:active { color: #ff0033; }
-    #link-tiktok:active { color: cyan; }
-    #link-instagram:active { color: #e1306c; }
-    #link-facebook:active { color: #1877f2; }
-    #link-x:active, #link-threads:active, #link-github:active { color: black; }
-    #link-email:active { color: gray; }
+    #link-youtube:hover { color: #ff0033; }
+    #link-tiktok:hover { color: cyan; }
+    #link-instagram:hover { color: #e1306c; }
+    #link-facebook:hover { color: #1877f2; }
+    #link-x:hover, #link-threads:hover, #link-github:hover { color: black; }
+    #link-email:hover { color: gray; }
     
-    /* 3. Responsive */
-    @media (hover: hover) {
-      #link-youtube:hover { color: #ff0033; }
-      #link-tiktok:hover { color: cyan; }
-      #link-instagram:hover { color: #e1306c; }
-      #link-facebook:hover { color: #1877f2; }
-      #link-x:hover, #link-threads:hover, #link-github:hover { color: black; }
-      #link-email:hover { color: gray; }
-    }
-    
-    /* 4. Animation */
+    /* 3. Animation */
     @keyframes showItem { from { opacity: 0; transform: translate(0, 100%); } to { opacity: 1; transform: translate(0, 0); } }
     @keyframes blink { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
   </style>
