@@ -30,15 +30,20 @@
     * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
     
     /* 2. Content Container */
-    /* About */
-    .link-icon { font-size: 1.3rem; color: white; text-decoration: none; transition: 0.3s ease; }
+    /* Connect Container */
+    .link-icon {
+      font-size: 1.4rem;
+      color: white;
+      text-shadow: 0 2px 5px black;
+      transition: 0.3s ease;
+    }
     
     #link-youtube:hover { color: #ff0033; }
     #link-tiktok:hover { color: cyan; }
-    #link-instagram:hover { color: #e1306c; }
+    #link-instagram:hover { color: #dd2a7b; }
     #link-facebook:hover { color: #1877f2; }
     #link-x:hover, #link-threads:hover, #link-github:hover { color: black; }
-    #link-email:hover { color: gray; }
+    #link-email:hover { color: lightgray; }
     
     /* 3. Animation */
     @keyframes showItem { from { opacity: 0; transform: translate(0, 100%); } to { opacity: 1; transform: translate(0, 0); } }
@@ -51,29 +56,118 @@
   <main style="
     width: 100dvw; height: 100dvh;
     display: flex; flex-direction: column;
-    padding: 2.5px;
-    gap: 2.5px;
-    animation: showItem 0.5s ease;
+    padding: 5px;
+    gap: 5px;
   ">
-    <!-- About -->
     <section style="
-      background: #b4b4b4;
-      border: 0.5px solid #3d3d3d; border-radius: 5px;
-      display: flex; flex-direction: column; justify-content: center; align-items: center;
-      padding: 2.5px;
-      gap: 2.5px;
+      background: rgba(235, 235, 235, 0.5);
+      border-radius: 10px;
+      box-shadow: 0 2px 15px black;
+      padding: 5px;
+      display: flex; flex-direction: column; justify-content: space-between; align-items: center;
+      gap: 5px;
       animation: showItem 1s ease;
     ">
       <div style="
-        width: 75px; height: 75px;
-        background: lightgray;
-        border: 0.5px solid #4e4e4e; border-radius: 5px;
+        width: 80px; height: 80px;
+        background: #4d4d4d;
+        border-radius: 50%;
+        box-shadow: 0 2px 7.5px #555555;
         overflow: hidden;
-      "><img src="img/profilepics.jpg" alt="Profile Picture" style="width: 100%; height: 100%; object-fit: cover;"></div>
+      "><img src="img/profilepics.jpg" alt="Profile Pictures" style="width: 100%; height: 100%; object-fit: cover;"></div>
       
-      <h2 style="font-size: 1.4rem; font-weight: bold; color: white;">FahYurRas</h2>
+      <h2 style="font-size: 1.3rem; font-weight: 650; color: #4d4d4d; text-shadow: 0 2px 5px #686868;">FahYurRas</h2>
       
-      <div style="display: flex; justify-content: center; align-items: center; gap: 2px;">
+      <h4 style="
+        font-size: 1.15rem; font-weight: 500;
+        color: #363636;
+        border-bottom: 0.5px solid #6d6d6d;
+        padding: 0 0 1.5px 0;
+      ">About Me</h4>
+      
+      <p style="font-size: 1.05rem; font-weight: 400; color: #222; text-align: center;">
+        <span id="typing-text"></span>
+        <span id="cursor" style="font-weight: bold; color: #666; animation: blink 1s infinite;">|</span>
+      </p>
+    </section>
+    
+    <section style="
+      background: rgba(235, 235, 235, 0.5);
+      border-radius: 10px;
+      box-shadow: 0 2px 15px black;
+      padding: 5px;
+      display: flex; flex-direction: column; justify-content: space-between; align-items: center;
+      gap: 5px;
+      animation: showItem 1s ease;
+    ">
+      <h4 style="
+        font-size: 1.15rem; font-weight: 500;
+        color: #363636;
+        border-bottom: 0.5px solid #6d6d6d;
+        padding: 0 0 1.5px 0;
+      ">Work</h4>
+      
+      <div style="
+        width: 100%;
+        background: #4a4a4a;
+        border: 1px solid #ededed; border-radius: 10px;
+        box-shadow: 0 1.5px 2px #444;
+        padding: 5px;
+        display: grid; grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+      ">
+        <span style="background: #c6c6c6; border-radius: 10px; padding: 2.5px; text-align: center;">☕ Coffee Farmer</span>
+        <span style="background: #c6c6c6; border-radius: 10px; padding: 2.5px; text-align: center;">👨‍💻 Developer</span>
+      </div>
+      
+      <h4 style="
+        font-size: 1.15rem; font-weight: 500;
+        color: #363636;
+        border-bottom: 0.5px solid #6d6d6d;
+        padding: 0 0 1.5px 0;
+      ">Announcement</h4>
+      
+      <div style="
+        width: 100%;
+        background: #4a4a4a;
+        border-radius: 10px;
+        box-shadow: 0 1.25px 2px #535353;
+        padding: 5px;
+        display: flex; flex-direction: column;
+        gap: 5px;
+      ">
+        <div style="display: flex; justify-content: center; align-items: center; gap: 5px;">
+          <span style="font-size: 2rem;">🎂</span>
+          <span style="font-size: 1.1rem; font-weight: 500; color: white;">I'm Born Since 6 July 2012</span>
+        </div>
+        
+        <div style="gap: 2.5px; text-align: center;">
+          <span id="clock" style="font-size: 1.1rem; font-weight: 500; color: #eee;"></span>
+          <b style="font-size: 1.1rem; color: #eee;">|</b>
+          <span id="date" style="font-size: 1.1rem; font-weight: 500; color: #eee;"></span>
+        </div>
+        
+        <span class="surprised-text" style="color: #dedede; text-align: center;"></span>
+      </div>
+    </section>
+    
+    <section style="
+      background: rgba(235, 235, 235, 0.5);
+      border-radius: 10px;
+      box-shadow: 0 2px 15px black;
+      padding: 5px;
+      display: flex; flex-direction: column; justify-content: space-between; align-items: center;
+      gap: 5px;
+      animation: showItem 1s ease;
+    ">
+      <h4 style="
+        font-size: 1.15rem; font-weight: 500;
+        color: #363636;
+        border-bottom: 0.5px solid #6d6d6d;
+        padding: 0 0 1.5px 0;
+      ">Connect</h4>
+      
+      <div style="display: flex; gap: 2px;">
         <a class="link-icon" id="link-youtube" href="https://www.youtube.com/@FahYurRas" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
         
         <a class="link-icon" id="link-tiktok" href="https://www.tiktok.com/@fahyurras6" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
@@ -86,45 +180,22 @@
         
         <a class="link-icon" id="link-threads" href="https://www.threads.net/@fahyurras" target="_blank" rel="noopener noreferrer" aria-label="Threads"><i class="fab fa-square-threads"></i></a>
         
-        <a class="link-icon" id="link-github" href="https://www.github.com/fahyurras" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-
-        <a class="link-icon" id="link-email" href="mailto:fahyurras@gmail.com?subject=Hi,%20FahYurRas!" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
-      </div>
-      
-      <p style="font-size: 1.2rem; font-weight: 500; color: white; text-align: center;">
-        <span id="typing-text"></span>
-        <span id="cursor" style="font-weight: bold; animation: blink 1s infinite;">|</span>
-      </p>
-      
-      <div style="
-        background: #4d4d4d;
-        border-radius: 5px;
-        padding: 2.5px;
-        display: flex; justify-content: space-between; align-items: center;
-        gap: 2.5px;
-      ">
-        <span style="font-size: 2rem;">🎂</span>
-        <p style="font-size: 1.15rem; font-weight: 500; color: white;">Aku lahir pada tanggal 6 Juli 2012</p>
+        <a class="link-icon" id="link-github" href="https://github.com/fahyurras" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        
+        <a class="link-icon" id="link-email" href="mailto:fahyurras@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email"><i class="far fa-envelope"></i></a>
       </div>
     </section>
     
-    <section style="
-      background: #4b4b4b;
-      border: 0.5px solid #a5a5a5; border-radius: 5px;
-      display: flex; flex-direction: column; justify-content: center; align-items: center;
-      padding: 2.5px;
-      gap: 2.5px;
-      animation: showItem 1s ease;
-    ">
-      <p style="font-size: 1.15rem; font-weight: 500; color: white;">© <span id="year"></span> FahYurRas</p>
-    </section>
+    <section style="animation: showItem 1s ease;"><footer style="font-size: 1.1rem; font-weight: 500; color: #424242; text-align: center;">© <span id="year"></span> FahYurRas</footer></section>
   </main>
   
   <script>
     // Run All
     "use strict";
     document.addEventListener('DOMContentLoaded', () => {
-      const text = "Hi, i'm FahYurRas. I am a developer & coffee farmer from Lampung, Indonesia. I love creating website, apps, & games."; let index = 0;
+      // 1. Typing Text Effect
+      const text = "Hi, i'm Fahreza Yurian Rastafara. People call me Ejak. I am are a developer & coffee farmer from Lampung, Indonesia. I love making apps & games.";
+      let index = 0;
       function typingEffect() {
         if (document.getElementById('typing-text') && index <= text.length) {
           document.getElementById('typing-text').textContent = text.substring(0, index);
@@ -134,6 +205,27 @@
       }
       typingEffect();
       
+      // 2. World Time System
+      function updateTime() {
+        const now = new Date();
+        
+        let day = String(now.getDay()).padStart(2, '0');
+        let month = String(now.getMonth()).padStart(2, '0');
+        let year = String(now.getFullYear()).padStart(2, '0');
+        
+        let hours = String(now.getHours()).padStart(2, '0');
+        let minutes = String(now.getMinutes()).padStart(2, '0');
+        let seconds = String(now.getSeconds()).padStart(2, '0');
+        
+        document.getElementById('clock').textContent = `${hours}:${minutes}:${seconds}`;
+        document.getElementById('date').textContent = `${day}/${month}/${year}`;
+        
+        if (day === 6 && (month + 1) === 7) { document.querySelector('.surprised-text').textContent = "It's time! Happy birthday to me 🎉."; } else { document.querySelector('.surprised-text').textContent = "It's not time."; }
+      }
+      updateTime();
+      setInterval(updateTime, 1000);
+      
+      // 3. Copyright Sign
       if (document.getElementById('year')) document.getElementById('year').textContent = new Date().getFullYear();
     });
   </script>
