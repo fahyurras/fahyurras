@@ -125,7 +125,7 @@
         color: #363636;
         border-bottom: 0.5px solid #6d6d6d;
         padding: 0 0 1.5px 0;
-      ">Announcement</h4>
+      ">Info</h4>
       
       <div style="
         width: 100%;
@@ -136,18 +136,10 @@
         display: flex; flex-direction: column;
         gap: 5px;
       ">
-        <div style="display: flex; justify-content: center; align-items: center; gap: 5px;">
-          <span style="font-size: 2rem;">🎂</span>
-          <span style="font-size: 1.1rem; font-weight: 500; color: white;">I'm Born Since 6 July 2012</span>
-        </div>
-        
-        <div style="gap: 2.5px; text-align: center;">
-          <span id="clock" style="font-size: 1.1rem; font-weight: 500; color: #eee;"></span>
-          <b style="font-size: 1.1rem; color: #eee;">|</b>
-          <span id="date" style="font-size: 1.1rem; font-weight: 500; color: #eee;"></span>
-        </div>
-        
-        <span class="surprised-text" style="color: #dedede; text-align: center;"></span>
+        <p style="padding: 0 2.5px; text-align: center;">
+          <span style="font-size: 1.75rem;">🎂</span>
+          <span style="font-size: 1.15rem; font-weight: 500; color: #e5e5e5;">6 July 2012</span>
+        </p>
       </div>
     </section>
     
@@ -205,27 +197,7 @@
       }
       typingEffect();
       
-      // 2. World Time System
-      function updateTime() {
-        const now = new Date();
-        
-        let day = String(now.getDay()).padStart(2, '0');
-        let month = String(now.getMonth()).padStart(2, '0');
-        let year = String(now.getFullYear()).padStart(2, '0');
-        
-        let hours = String(now.getHours()).padStart(2, '0');
-        let minutes = String(now.getMinutes()).padStart(2, '0');
-        let seconds = String(now.getSeconds()).padStart(2, '0');
-        
-        document.getElementById('clock').textContent = `${hours}:${minutes}:${seconds}`;
-        document.getElementById('date').textContent = `${day}/${month}/${year}`;
-        
-        if (day === 6 && (month + 1) === 7) { document.querySelector('.surprised-text').textContent = "It's time! Happy birthday to me 🎉."; } else { document.querySelector('.surprised-text').textContent = "It's not time."; }
-      }
-      updateTime();
-      setInterval(updateTime, 1000);
-      
-      // 3. Copyright Sign
+      // 2. Copyright Sign
       if (document.getElementById('year')) document.getElementById('year').textContent = new Date().getFullYear();
     });
   </script>
