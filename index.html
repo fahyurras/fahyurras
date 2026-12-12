@@ -30,7 +30,17 @@
     * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
     
     /* 2. Content Container */
-    /* Connect Container */
+    /* Contents (Container) */
+    .link-btn {
+      font-size: 1.2rem; font-weight: 500;
+      color: gray;
+      text-align: end;
+      transition: 0.3s ease;
+    }
+      
+    .link-btn:hover { color: white; }
+    
+    /* Contents (Container) */
     .link-icon {
       font-size: 1.4rem;
       color: white;
@@ -133,13 +143,45 @@
         border-radius: 10px;
         box-shadow: 0 1.25px 2px #535353;
         padding: 5px;
-        display: flex; flex-direction: column;
+        display: flex; justify-content: center; align-items: center;
         gap: 5px;
       ">
-        <p style="padding: 0 2.5px; text-align: center;">
+        <p style="text-align: center;">
           <span style="font-size: 1.75rem;">🎂</span>
           <span style="font-size: 1.15rem; font-weight: 500; color: #e5e5e5;">6 July 2012</span>
         </p>
+      </div>
+      
+      <h4 style="
+        font-size: 1.15rem; font-weight: 500;
+        color: #363636;
+        border-bottom: 0.5px solid #6d6d6d;
+        padding: 0 0 1.5px 0;
+      ">Studio</h4>
+      
+      <div style="
+        width: 100%;
+        background: #4a4a4a;
+        border-radius: 10px;
+        box-shadow: 0 1.25px 2px #535353;
+        padding: 5px;
+        display: flex; justify-content: space-between; align-items: center;
+        gap: 5px;
+      ">
+        <div style="
+          width: 80px; height: 80px;
+          background: #4d4d4d;
+          border-radius: 10px;
+          box-shadow: 0 2px 7.5px #555555;
+          flex-shrink: 0;
+          overflow: hidden;
+        "><img src="img/witsicon.jpg" alt="Profile Pictures" style="width: 100%; height: 100%; object-fit: cover;"></div>
+        
+        <div style="display: flex; flex-direction: column; gap: 5px;">
+          <a class="link-btn" href="https://whereisthestudio.vercel.app">Where Is The Studio</a>
+          
+          <p style="text-align: end;">Where Is The Studio is my studio. I made this studio for my project. Like apps & games.</p>
+        </div>
       </div>
     </section>
     
