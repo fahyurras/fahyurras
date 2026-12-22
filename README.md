@@ -6,8 +6,8 @@ Hi, i'm FahYurRas 👋! I am a developer & coffee farmer from Lampung, Indonesia
 <img src="https://img.shields.io/badge/CSS-2945F1?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Git-F14E32?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Spck%20Editor-000000?style=for-the-badge&logo=code&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Spck%20Editor-000000?style=for-the-badge&logo=code&logoColor=white" alt="Spck Editor" />
 
 ## Connect With Me
 [![YouTube](https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@FahYurRas)
